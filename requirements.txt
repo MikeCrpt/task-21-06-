@@ -6,3 +6,4 @@ statsmodels
 scipy
 requests
 fpdf2
+plotly
